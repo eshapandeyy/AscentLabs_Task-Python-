@@ -7,11 +7,15 @@ What has been build:
 4. Else we will print the random answers from the list using "random" module
 
 Sample Run:
+
 PS C:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks> python -u "c:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks\task1.py"
 
 Question: This is so cool, right?
+
 No chance
+
 Question: quit
+
 Quit!
 
 
@@ -25,19 +29,31 @@ What has been build:
 5. For sorting the playlist in alphabetically order, we will use "playlist.sort()"
 
 Sample Run:
+
 PS C:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks> & 'C:\Users\eshah\AppData\Local\Programs\Python\Python313\python.exe' 'c:/Users/eshah/Downloads/eshaaaa/OneDrive/Desktop/Tasks/task2.py'
 
 The Playlist: Let it go, Last Chritsmas, Blinding Lights, Purple Rain
+
 Taks: Add or Remove a song or Quit: Add
+
 Song name to add: Tum se hi
-The modified playlist: Let it go, Last Chritsmas, Blinding Lights, Purple Rain, Tum se hi 
+
+The modified playlist: Let it go, Last Chritsmas, Blinding Lights, Purple Rain, Tum se hi
+
 Taks: Add or Remove a song or Quit: remove
+
 Which song to remove: let it go
+
 The Modified Playlist: Last Chritsmas, Blinding Lights, Purple Rain, Tum se hi
+
 Taks: Add or Remove a song or Quit: quit
+
 Quitting!
+
 Shuffling the Playlist: Tum se hi, Last Chritsmas, Purple Rain, Blinding Lights 
+
 Sorting the playlist in Alphabetically order: Blinding Lights, Last Chritsmas, Purple Rain, Tum se hi
+
 
 What else could be Done: Can use Tkinter for GUI and made a window for this with buttons having all the command it would be fun
 
@@ -54,12 +70,17 @@ What has been build:
 "Try and except" is used for ValueError and ZeroDevision exception
 
 Sample Run:
+
 PS C:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks> python -u "c:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks\task3.py"
 
 Enter the bill amount: 50$
+
 Enter the tip percentage: 20%
+
 Enter number of people: 2
+
 The total bill is:  60.00$
+
 Each person pays:  30.00$
 
 
@@ -74,32 +95,45 @@ What had been build:
 Match statement is used to know from the user where they want to know the meaning or add new slang or quit!
 
 Sample Run:
+
 S C:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks> & 'C:\Users\eshah\AppData\Local\Programs\Python\Python313\python.exe' 'c:/Users/eshah/Downloads/eshaaaa/OneDrive/Desktop/Tasks/task4.py'
 
 -------Slangs in Dictionary------
+
 bet
 mid
 mog
 crash out
+
 -------------Choice-------------------
+
 1. To know the meaning of slang
 2. To add new slang
 3.Quit
+
 Enter the choice number: 1
 Enter the slang: bet
 bet means: okay or consider it done
+
 -------------------------------
+
 Enter the choice number: 2
 Enter new slang name: no cap
 Enter new slang meaning: not lying
 New slang added!
+
 -------------------------------
+
 Enter the choice number: 1
 Enter the slang: no cap
 no cap means: not lying
+
 -------------------------------
+
 Enter the choice number: 3
+
 Thank You!
+
 
 
 
