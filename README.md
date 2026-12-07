@@ -1,0 +1,101 @@
+Task 1- Magic 8- Ball: Ask a question, get randomly picked answer.
+
+What has been build:
+1. "my_list" list is made that stores the answers that will be randomly selected to answer the questions
+2. Taking the question from user
+3. If question is quit will stop the program
+4. Else we will print the random answers from the list using "random" module
+
+Sample Run:
+PS C:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks> python -u "c:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks\task1.py"
+Question: This is so cool, right?
+No chance
+Question: quit
+Quit!
+
+
+Task 2- Playlist Organizer: Manage a list of songs add, remove, shuffle and sort.
+
+What has been build:
+1. "playlist" list is hade to store some songs name
+2. Will take input from the user saying if they want to add or remove a song or they want to quit
+3. For adding the song we will use ".append()" and for removing the song we will use ".remove()" and if user choose to quit we will use "break"
+4. For shuffling the playlist will use "random.shuffle()"
+5. For sorting the playlist in alphabetically order, we will use "playlist.sort()"
+
+Sample Run:
+PS C:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks> & 'C:\Users\eshah\AppData\Local\Programs\Python\Python313\python.exe' 'c:/Users/eshah/Downloads/eshaaaa/OneDrive/Desktop/Tasks/task2.py'
+The Playlist: Let it go, Last Chritsmas, Blinding Lights, Purple Rain
+Taks: Add or Remove a song or Quit: Add
+Song name to add: Tum se hi
+The modified playlist: Let it go, Last Chritsmas, Blinding Lights, Purple Rain, Tum se hi 
+Taks: Add or Remove a song or Quit: remove
+Which song to remove: let it go
+The Modified Playlist: Last Chritsmas, Blinding Lights, Purple Rain, Tum se hi
+Taks: Add or Remove a song or Quit: quit
+Quitting!
+Shuffling the Playlist: Tum se hi, Last Chritsmas, Purple Rain, Blinding Lights 
+Sorting the playlist in Alphabetically order: Blinding Lights, Last Chritsmas, Purple Rain, Tum se hi
+
+What else could be Done: Can use Tkinter for GUI and made a window for this with buttons having all the command it would be fun
+
+
+Task 3- Tip & Split Calculator: Reusable functions to calculate a tip and split a bill between friends
+
+What has been build:
+1. There is a function named total_bill() which takes tip_percent and bill_amount as an argument
+2. Inside the total_bill() there is tip() taking the same argument and calculating tip_amount
+3. total_bill() calculated the total bill amount and returns it
+4. Will take the input from user like what is the bill amount and tip amount and how many people are there for splitting the bill purpose
+5. Will call the functions and get the output and then printing it
+
+"Try and except" is used for ValueError and ZeroDevision exception
+
+Sample Run:
+PS C:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks> python -u "c:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks\task3.py"
+Enter the bill amount: 50$
+Enter the tip percentage: 20%
+Enter number of people: 2
+The total bill is:  60.00$
+Each person pays:  30.00$
+
+
+Task 4 - Campus Slang Dictionary: Look up campus or hostel slangs and adding your own entries
+
+What had been build:
+1. "slangs" dictionary is made where some slangs(key) and it meaning(value) has been stored
+2. Two functions are made named "slang_meaning()" for searching the slang meaning from the existing dictionary and "new_slan_meaning" for adding a slang with its meaning in existing dictionary
+3. "slang_meaning" takes "slangs" as argument and ask user to enter the slang whose meaning they want to know and then it used "in" operator check the slang existing in the dictionary or not and gives output accordingly
+4. "new_slang_meaning" takes no arguments, it asks the user for new_slang and new_meaning and adds it in existing dictionary
+
+Match statement is used to know from the user where they want to know the meaning or add new slang or quit!
+
+Sample Run:
+S C:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks> & 'C:\Users\eshah\AppData\Local\Programs\Python\Python313\python.exe' 'c:/Users/eshah/Downloads/eshaaaa/OneDrive/Desktop/Tasks/task4.py'
+-------Slangs in Dictionary------
+bet
+mid
+mog
+crash out
+-------------Choice-------------------
+1. To know the meaning of slang
+2. To add new slang
+3.Quit
+Enter the choice number: 1
+Enter the slang: bet
+bet means: okay or consider it done
+-------------------------------
+Enter the choice number: 2
+Enter new slang name: no cap
+Enter new slang meaning: not lying
+New slang added!
+-------------------------------
+Enter the choice number: 1
+Enter the slang: no cap
+no cap means: not lying
+-------------------------------
+Enter the choice number: 3
+Thank You!
+
+
+
