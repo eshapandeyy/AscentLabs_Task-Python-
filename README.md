@@ -8,6 +8,7 @@ What has been build:
 
 Sample Run:
 PS C:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks> python -u "c:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks\task1.py"
+
 Question: This is so cool, right?
 No chance
 Question: quit
@@ -25,6 +26,7 @@ What has been build:
 
 Sample Run:
 PS C:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks> & 'C:\Users\eshah\AppData\Local\Programs\Python\Python313\python.exe' 'c:/Users/eshah/Downloads/eshaaaa/OneDrive/Desktop/Tasks/task2.py'
+
 The Playlist: Let it go, Last Chritsmas, Blinding Lights, Purple Rain
 Taks: Add or Remove a song or Quit: Add
 Song name to add: Tum se hi
@@ -53,6 +55,7 @@ What has been build:
 
 Sample Run:
 PS C:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks> python -u "c:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks\task3.py"
+
 Enter the bill amount: 50$
 Enter the tip percentage: 20%
 Enter number of people: 2
@@ -72,6 +75,7 @@ Match statement is used to know from the user where they want to know the meanin
 
 Sample Run:
 S C:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks> & 'C:\Users\eshah\AppData\Local\Programs\Python\Python313\python.exe' 'c:/Users/eshah/Downloads/eshaaaa/OneDrive/Desktop/Tasks/task4.py'
+
 -------Slangs in Dictionary------
 bet
 mid
