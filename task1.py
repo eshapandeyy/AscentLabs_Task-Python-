@@ -2,7 +2,8 @@
 
 import random
 
-my_list = ["Yes,definietly", "Ask again later", "No chance"]
+my_list = ["Yes,definietly", "Ask again later",
+           "No chance", "You can do it!", "Bruh! just leave it"]
 
 while True:
     question = input("Question: ").strip().lower()
