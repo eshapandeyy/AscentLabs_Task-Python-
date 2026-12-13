@@ -132,8 +132,43 @@ no cap means: not lying
 
 Enter the choice number: 3
 
-Thank You!
+
+Task 5- Digital Diary: Write daily journal entries to a file and read past ones back
+
+What has been build:
+1. There are two functions- finding() having keyword as argument and date_new() having entry_date as argument
+2. "match" statement is used to let the user have the choice of whether they can do entry in the journal or they can find entries by putting keyword
+3. date_new()- it helps to put entries in the diary, it uses "open(file_path,"a")" where it appends the contents in the file
+4. finding()- it helps to find the entry based on keyword, uses "open(file_path,"r")" where it first reads the file and then stores the whole entry in variable entries by file.read() as one string
+5. split() is used to divide the entry and store each entries in a list named as entry_list
+6. With the help of for loop we find the entry which have keyword or display "Keyword not founded!"
+
+Sample run:
+
+python -u "c:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\blahhh\Diary.py"
+
+1. Enter a entry
+2. Find a entry
+
+--------------------
+
+Choose option 1 or 2: 1
+Enter the entry date: 14/11/2026
+Appended
 
 
+<img width="632" height="373" alt="image" src="https://github.com/user-attachments/assets/09ee164c-36f2-48cc-8cf0-8b782e46c599" />
+
+
+python -u "c:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\blahhh\Diary.py"
+
+1. Enter a entry
+2. Find a entry
+   
+--------------------
+
+Choose option 1 or 2: 2
+Type the keyword to find in entry: stop
+Alright, i will stop now :)
 
 
