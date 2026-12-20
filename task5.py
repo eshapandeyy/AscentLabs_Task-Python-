@@ -3,7 +3,7 @@ import json
 import datetime
 import time
 
-file_path = "C:/Users/eshah/Downloads/eshaaaa/OneDrive/Desktop/Diary.json"
+file_path = 'Diary.txt'
 
 
 def finding(keyword):
@@ -29,17 +29,14 @@ def finding(keyword):
 
 def date_new(entry_date):
     contents = {
-        "date": entry_date,
-        "text": "Feel free to write your thoughts buddy!"
+        "date": entry_date
     }
-    try:
-        with open(file_path, "a") as file:
-            file.write(f"{contents['date']}\n{contents['text']}\n")
-            file.write("-"*50+"\n")
+    with open(file_path, "a") as file:
+        file.write("-"*50)
+        file.write("\n")
+        file.write(f"{contents['date']}\n")
         print("Appended")
         os.startfile(file_path)
-    except FileExistsError:
-        print("File already exists!")
 
 
 print("1. Enter a entry\n"
@@ -53,3 +50,5 @@ match choice:
     case "2":
         keyword = input("Type the keyword to find in entry: ").lower()
         finding(keyword)
+    case "":
+        print("Invalid!")
