@@ -18,6 +18,7 @@ Question: quit
 
 Quit!
 
+-------------------------------
 
 Task 2- Playlist Organizer: Manage a list of songs add, remove, shuffle and sort.
 
@@ -27,18 +28,19 @@ What has been build:
 3. For adding the song we will use ".append()" and for removing the song we will use ".remove()" and if user choose to quit we will use "break"
 4. For shuffling the playlist will use "random.shuffle()"
 5. For sorting the playlist in alphabetically order, we will use "playlist.sort()"
+6. For finding the longest title in playlist will use max() and key=lambda
 
 Sample Run:
 
-PS C:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks> & 'C:\Users\eshah\AppData\Local\Programs\Python\Python313\python.exe' 'c:/Users/eshah/Downloads/eshaaaa/OneDrive/Desktop/Tasks/task2.py'
+PS C:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks> python -u "c:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks\task2.py"
 
 The Playlist: Let it go, Last Chritsmas, Blinding Lights, Purple Rain
 
-Taks: Add or Remove a song or Quit: Add
+Taks: Add or Remove a song or Quit: add
 
 Song name to add: Tum se hi
 
-The modified playlist: Let it go, Last Chritsmas, Blinding Lights, Purple Rain, Tum se hi
+The modified playlist: Let it go, Last Chritsmas, Blinding Lights, Purple Rain, Tum se hi 
 
 Taks: Add or Remove a song or Quit: remove
 
@@ -50,13 +52,33 @@ Taks: Add or Remove a song or Quit: quit
 
 Quitting!
 
-Shuffling the Playlist: Tum se hi, Last Chritsmas, Purple Rain, Blinding Lights 
+-----------Menu-----------
+1. Sorting the playlist
+2. Shuffling the playlist
+3. Longest Title in playlist
+4. Quit
+   
+Enter any one choice(1-4): 1
 
 Sorting the playlist in Alphabetically order: Blinding Lights, Last Chritsmas, Purple Rain, Tum se hi
 
+Enter any one choice(1-4): 2
+
+Shuffling the Playlist: Tum se hi, Purple Rain, Last Chritsmas, Blinding Lights 
+
+Enter any one choice(1-4): 3
+
+Blinding Lights
+
+Enter any one choice(1-4): 4
+
+Quitting!
+
+Thank You
 
 What else could be Done: Can use Tkinter for GUI and made a window for this with buttons having all the command it would be fun
 
+-------------------------------
 
 Task 3- Tip & Split Calculator: Reusable functions to calculate a tip and split a bill between friends
 
@@ -83,6 +105,7 @@ The total bill is:  60.00$
 
 Each person pays:  30.00$
 
+-------------------------------
 
 Task 4 - Campus Slang Dictionary: Look up campus or hostel slangs and adding your own entries
 
@@ -132,6 +155,7 @@ no cap means: not lying
 
 Enter the choice number: 3
 
+-------------------------------
 
 Task 5- Digital Diary: Write daily journal entries to a file and read past ones back
 
@@ -145,30 +169,61 @@ What has been build:
 
 Sample run:
 
-python -u "c:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\blahhh\Diary.py"
-
+PS C:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks> python -u "c:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks\task5.py"      
 1. Enter a entry
 2. Find a entry
-
 --------------------
-
 Choose option 1 or 2: 1
-Enter the entry date: 14/11/2026
+Enter the entry date: 21/11/2026
 Appended
 
-
-<img width="632" height="373" alt="image" src="https://github.com/user-attachments/assets/09ee164c-36f2-48cc-8cf0-8b782e46c599" />
-
-
-python -u "c:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\blahhh\Diary.py"
-
+python -u "c:\Users\eshah\Downloads\eshaaaa\OneDrive\Desktop\Tasks\task5.py"
 1. Enter a entry
 2. Find a entry
-   
 --------------------
-
 Choose option 1 or 2: 2
-Type the keyword to find in entry: stop
-Alright, i will stop now :)
+
+Type the keyword to find in entry: sure
+
+22/11/2026
+For sure, byeeee
+
+<img width="422" height="308" alt="Screenshot 2026-12-22 104702" src="https://github.com/user-attachments/assets/834229ee-8773-49f5-a48e-c25cd437d318" />
+
+-------------------------------
+
+Task 6- Live Weather Check: Type any city, get the current weather, instantly.
+
+What has been build:
+1.  Takes city name as input and then gives temperature, description with emoji
+2.  Used PyQt6 for User Interface
+3.  Widgets involved are: Qlabel-city_name,temperature,emoji,description
+                           QLineEdit-name_enter
+                            QPushButton-submit_button
+4. Functions made:
+   1. initUI(self): it is made for doing all the formating, css styling of widgets
+   2. get_weather_info(self): it is used for make request and getting info from api and if any            occur it handles the situation by having different cases
+   3. errror_message(self,message): it is used to display message on window if some error occurs
+   4. display_weather(self,data): it access the data from get_weather_info() and in that temperature and description is accessed to display
+   5. weather_emoji(weather_id): it is a static method and returns emoji on basis of weather "id" key
+      
+   Weather condition codes example:
+<img width="456" height="462" alt="image" src="https://github.com/user-attachments/assets/f5ad4d02-a93e-4f29-9d36-b2dc0b3c2cbe" />
+<img width="438" height="465" alt="image" src="https://github.com/user-attachments/assets/1bcadb1c-d94c-4ab3-b0b2-e87073275b7d" />
+
+According to condition codes emojis are set
+
+Sample run:
+
+<img width="502" height="472" alt="image" src="https://github.com/user-attachments/assets/5f3392ab-96d0-4f62-8786-a2948460397d" />
+
+
+
+
+
+
+
+
+
 
 
